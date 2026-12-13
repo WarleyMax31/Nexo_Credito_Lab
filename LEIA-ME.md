@@ -1,129 +1,69 @@
-# Nexo Crédito Corporativo — Projeto de Ciência de Dados
+# Nexo Crédito Lab
 
 ## Sobre o projeto
 
-O **Nexo Crédito Corporativo** é um projeto educacional de análise de dados desenvolvido a partir de uma base de dados fictícia do setor financeiro.
+Projeto acadêmico de análise de dados financeiros, desenvolvido a partir de uma base de dados fictícia de uma empresa de crédito empresarial.
 
-O projeto simula operações de uma empresa de crédito corporativo, envolvendo análise de crédito, empresas, contratos, antecipação de recebíveis, pagamentos, parcelas, garantias e despesas operacionais.
+Os dados utilizados foram previamente tratados e validados no projeto Nexo Crédito Original.
 
-O objetivo é aplicar conceitos de Ciência de Dados para transformar dados brutos em informações estruturadas, contribuindo para análises financeiras, identificação de riscos e apoio à tomada de decisões.
+## Objetivo
 
-> Todos os dados utilizados são fictícios e foram criados exclusivamente para fins de estudo e desenvolvimento de portfólio.
-
-## Objetivos do projeto
-
-- Desenvolver habilidades práticas em análise e tratamento de dados.
-- Identificar inconsistências, duplicidades e dados ausentes.
-- Aplicar técnicas de limpeza e padronização de dados.
-- Explorar informações financeiras e operacionais.
-- Desenvolver análises que auxiliem na identificação de riscos de crédito.
-- Preparar dados para análises e construção de indicadores de negócio.
+Identificar problemas empresariais por meio da análise de dados, desenvolver propostas de melhoria e construir indicadores de desempenho para auxiliar na tomada de decisões.
 
 ## Tecnologias utilizadas
 
-| Tecnologia | Aplicação |
-|---|---|
-| Python | Desenvolvimento e manipulação dos dados |
-| Pandas | Limpeza, tratamento e análise de dados |
-| Jupyter Notebook | Desenvolvimento das análises |
-| SQL / MySQL | Consultas e gerenciamento de dados |
-| Power BI | Visualização e construção de indicadores |
-
-## Estrutura do projeto
-
-```text
-Nexo_Credito_Original/
-│
-├── dados_brutos/
-│   ├── analises_credito.csv
-│   ├── antecipacao_recebiveis.csv
-│   ├── antecipacoes.csv
-│   ├── clientes_contatos.csv
-│   ├── contratos.csv
-│   ├── despesas_operacionais.csv
-│   ├── empresas.csv
-│   ├── garantias.csv
-│   ├── historico_status.csv
-│   ├── metas_mensais.csv
-│   ├── operacoes_credito.csv
-│   ├── pagamentos.csv
-│   ├── parcelas.csv
-│   ├── recebiveis.csv
-│   ├── receitas_financeiras.csv
-│   ├── renegociacoes.csv
-│   └── sacados.csv
-│
-├── dados_tratados/
-│   ├── Dados_dos_Clientes.ipynb
-│   ├── analises_creditos.ipynb
-│   ├── antecipacao.ipynb
-│   ├── antecipacao_recebiveis.ipynb
-│   ├── contratos.ipynb
-│   ├── despesas_operacionais.ipynb
-│   ├── empresas.ipynb
-│   └── garantias.ipynb
-│
-├── .gitignore
-└── LEIA-ME.md
-```
-
-## Etapas de desenvolvimento
-
-### 1. Exploração dos dados
-- Conhecimento das estruturas das tabelas.
-- Identificação dos tipos de dados.
-- Análise da quantidade de registros e colunas.
-- Verificação inicial da qualidade dos dados.
-
-### 2. Tratamento e limpeza
-- Identificação e tratamento de valores ausentes.
-- Remoção de espaços desnecessários.
-- Padronização de textos e categorias.
-- Conversão de datas e valores monetários.
-- Identificação e análise de registros duplicados.
-- Verificação de consistência entre tabelas.
-
-### 3. Análise de crédito
-- Classificação de clientes por score de crédito.
-- Análise do percentual de endividamento.
-- Comparação entre limites solicitados e aprovados.
-- Identificação de situações de risco.
-- Construção de indicadores para apoiar decisões de crédito.
-
-### 4. Análise financeira e operacional
-- Análise de contratos e operações de crédito.
-- Estudo de antecipação de recebíveis.
-- Análise de pagamentos e parcelas.
-- Acompanhamento de despesas operacionais.
-- Exploração de garantias e renegociações.
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
+- SQL
+- Power BI
+- Git e GitHub
 
 ## Base de dados
 
-O projeto utiliza 17 arquivos CSV fictícios, representando diferentes áreas de uma operação financeira.
+- 17 tabelas tratadas.
+- 35.428 registros exportados.
+- Dados financeiros, cadastrais e operacionais.
 
-A versão de estudo contém inconsistências introduzidas propositalmente para permitir a prática de técnicas de qualidade e tratamento de dados.
+## Estrutura do projeto
 
-## Resultados e aprendizado
+| Diretório | Finalidade |
+|---|---|
+| dados_limpos | Base de dados tratada |
+| analises_python | Exploração inicial dos dados |
+| desafios | Análises e resolução de problemas empresariais |
+| consultas_sql | Consultas analíticas |
+| visualizacoes | Gráficos e representações visuais |
+| resultados | Indicadores e resultados das análises |
+| dashboard | Dashboard consolidado em Power BI |
 
-O desenvolvimento do projeto proporciona experiência prática em:
+## Metodologia
 
-- Manipulação e análise de dados com Python e Pandas.
-- Tratamento e padronização de bases de dados.
-- Identificação de inconsistências e problemas de qualidade.
-- Análise exploratória de dados.
-- Interpretação de indicadores financeiros.
-- Aplicação de conceitos de análise de crédito e apoio à decisão.
+1. Identificação do problema empresarial.
+2. Exploração dos dados.
+3. Definição das regras de negócio.
+4. Desenvolvimento da análise.
+5. Visualização dos resultados.
+6. Diagnóstico empresarial.
+7. Proposta de melhoria.
+8. Definição dos indicadores de desempenho.
+9. Construção do dashboard.
+
+## Desafios
+
+### Desafio 01 — Pontualidade dos pagamentos
+
+Análise estatística e temporal dos pagamentos, investigando a evolução dos atrasos e propondo ações de conscientização financeira para melhorar a pontualidade dos clientes.
+
+## Considerações
+
+O Nexo Crédito Lab é um ambiente independente de análise de dados. Os processos de engenharia de dados, tratamento, auditoria e automação são mantidos separadamente no projeto Nexo Crédito Original.
 
 ## Autor
 
-**Warley Max**
+Warley Max
 
-Estudante de Engenharia de Software | Formação em Ciência de Dados pela Harve.
-
-Interesses: Ciência de Dados, Análise de Dados, Engenharia de Dados, Machine Learning e Inteligência Artificial Generativa.
-
-[GitHub](https://github.com/WarleyMax31)
-
----
-
-*Projeto desenvolvido para fins educacionais e composição de portfólio profissional.*
+Projeto acadêmico — Ciência de Dados.
