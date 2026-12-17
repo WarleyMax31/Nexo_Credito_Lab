@@ -1,0 +1,38 @@
+[33m4c424c8[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m refs/heads/main@{0}: pull origin main: Fast-forward
+[33m4c424c8[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m refs/remotes/origin/main@{0}: pull origin main: fast-forward
+[33m4c424c8[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m HEAD@{0}: pull origin main: Fast-forward
+[33med8a1bf[m refs/remotes/origin/main@{1}: update by push
+[33med8a1bf[m refs/heads/main@{1}: commit: Atualizacao geral do Nexo Credito Lab - Desafios 01 a 04
+[33med8a1bf[m HEAD@{1}: commit: Atualizacao geral do Nexo Credito Lab - Desafios 01 a 04
+[33m2eecfce[m refs/remotes/origin/main@{2}: update by push
+[33m2eecfce[m refs/heads/main@{2}: commit: Atualizacao do notebook do desafio 03
+[33m2eecfce[m HEAD@{2}: commit: Atualizacao do notebook do desafio 03
+[33me458cbc[m refs/remotes/origin/main@{3}: update by push
+[33me458cbc[m refs/heads/main@{3}: commit: Conclusao do desafio 03 - Evolucao mensal das liberacoes e recebimentos
+[33me458cbc[m HEAD@{3}: commit: Conclusao do desafio 03 - Evolucao mensal das liberacoes e recebimentos
+[33m2478fd6[m refs/remotes/origin/main@{4}: update by push
+[33m2478fd6[m refs/heads/main@{4}: commit: Conclusao do desafio 02 - Tempo de liberacao do credito
+[33m2478fd6[m HEAD@{4}: commit: Conclusao do desafio 02 - Tempo de liberacao do credito
+[33m0aee5e4[m refs/remotes/origin/main@{5}: update by push
+[33m0aee5e4[m refs/heads/main@{5}: commit: Complemento do desafio 01 - Mediana dos dias de atraso
+[33m0aee5e4[m HEAD@{5}: commit: Complemento do desafio 01 - Mediana dos dias de atraso
+[33me644a13[m refs/remotes/origin/main@{6}: update by push
+[33me644a13[m refs/heads/main@{6}: commit: Atualizacao do notebook de exploracao dos dados
+[33me644a13[m HEAD@{6}: commit: Atualizacao do notebook de exploracao dos dados
+[33mdb8b4ff[m refs/remotes/origin/main@{7}: update by push
+[33mdb8b4ff[m refs/heads/main@{7}: commit: Conclusao do desafio 01 - Analise de pontualidade dos pagamentos
+[33mdb8b4ff[m HEAD@{7}: commit: Conclusao do desafio 01 - Analise de pontualidade dos pagamentos
+[33ma53084b[m refs/remotes/origin/main@{8}: update by push
+[33ma53084b[m refs/heads/main@{8}: commit: Refatoracao do ambiente academico e simplificacao da estrutura
+[33ma53084b[m HEAD@{8}: commit: Refatoracao do ambiente academico e simplificacao da estrutura
+[33m9e742b9[m[33m ([m[1;31morigin/backup-antes-limpeza[m[33m, [m[1;32mbackup-antes-limpeza[m[33m)[m refs/remotes/origin/HEAD@{0}: fetch
+[33m9e742b9[m[33m ([m[1;31morigin/backup-antes-limpeza[m[33m, [m[1;32mbackup-antes-limpeza[m[33m)[m refs/remotes/origin/backup-antes-limpeza@{0}: update by push
+[33m9e742b9[m[33m ([m[1;31morigin/backup-antes-limpeza[m[33m, [m[1;32mbackup-antes-limpeza[m[33m)[m refs/heads/backup-antes-limpeza@{0}: branch: Created from main
+[33m9e742b9[m[33m ([m[1;31morigin/backup-antes-limpeza[m[33m, [m[1;32mbackup-antes-limpeza[m[33m)[m refs/remotes/origin/main@{9}: update by push
+[33m9e742b9[m[33m ([m[1;31morigin/backup-antes-limpeza[m[33m, [m[1;32mbackup-antes-limpeza[m[33m)[m refs/heads/main@{9}: commit: Remocao de arquivo acidental
+[33m9e742b9[m[33m ([m[1;31morigin/backup-antes-limpeza[m[33m, [m[1;32mbackup-antes-limpeza[m[33m)[m HEAD@{9}: commit: Remocao de arquivo acidental
+[33mfb7ae4f[m refs/remotes/origin/main@{10}: update by push
+[33mfb7ae4f[m refs/heads/main@{10}: commit: Preparacao do ambiente de analise de dados academico
+[33mfb7ae4f[m HEAD@{10}: commit: Preparacao do ambiente de analise de dados academico
+[33m90f0976[m refs/heads/main@{11}: clone: from https://github.com/WarleyMax31/Nexo_Credito_Original.git
+[33m90f0976[m HEAD@{11}: clone: from https://github.com/WarleyMax31/Nexo_Credito_Original.git
