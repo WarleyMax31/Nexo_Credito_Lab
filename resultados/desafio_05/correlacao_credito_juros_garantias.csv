@@ -1,0 +1,4 @@
+﻿variavel;valor_aprovado;taxa_juros_mensal;quantidade_garantias
+valor_aprovado;1,0;-0,1015;-0,0628
+taxa_juros_mensal;-0,1015;1,0;-0,006
+quantidade_garantias;-0,0628;-0,006;1,0
